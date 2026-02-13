@@ -1,0 +1,1 @@
+# atol-format-sanger-config
